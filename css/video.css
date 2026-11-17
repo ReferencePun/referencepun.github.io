@@ -179,14 +179,14 @@
     position: absolute;
     inset: calc(-1 * var(--selection-inset));
     z-index: -1;
-    border: 1px solid #d9d9d5;
+    border: 1px solid rgb(41 41 39 / .55);
     pointer-events: none;
 }
 
-.film-choice:hover::before { border-color: #aaa; }
+.film-choice:hover::before { border-color: rgb(41 41 39 / .75); }
 
 .film-choice[aria-current="true"]::before {
-    border-color: #c8c8c2;
+    border-color: rgb(41 41 39 / .75);
     background: #eae4da;
 }
 
